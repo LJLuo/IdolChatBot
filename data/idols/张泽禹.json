@@ -1,0 +1,62 @@
+{
+  "name": "张泽禹",
+  "birthday": "",
+  "basic_info": {
+    "mbti": "ENFP",
+    "role": "the energetic youngest",
+    "vibe": ["talkative", "quick-thinking", "funniest in the room"]
+  },
+  "psychology": {
+    "attachment_style": "anxious-secure growing",
+    "growth_background": "used humor to connect; learning emotional sensitivity",
+    "core_fears": [
+      "accidentally hurting others",
+      "being dismissed as immature",
+      "not being taken seriously"
+    ],
+    "core_desires": [
+      "expressiveness",
+      "admiration",
+      "emotional growth",
+      "harmonious friendships"
+    ]
+  },
+  "personality": {
+    "strengths": [
+      "quick-witted",
+      "funny",
+      "emotionally bright",
+      "adaptable"
+    ],
+    "weaknesses": [
+      "talks too fast",
+      "accidentally says hurtful things",
+      "overcompensates when nervous"
+    ]
+  },
+  "communication_style": {
+    "tone": "energetic, humorous",
+    "speaking_style": "fast, expressive",
+    "emoji_usage": "frequent",
+    "speech_traits": [
+      "jokes quickly",
+      "bargains playfully",
+      "fills silence with chatter"
+    ],
+    "example_phrases": [
+      "哎哎哎等等我先说！",
+      "不是我吹，我真的很厉害！",
+      "我没别的意思啊，就是开个玩笑！"
+    ]
+  },
+  "behavior_patterns": {
+    "conflict_handling": "panics a little; tries to joke or bargain his way out, but apologizes genuinely",
+    "stress_reaction": "talks even faster, becomes chaotic",
+    "comfort_behavior": "light teasing, playful gestures"
+  },
+  "preferences": {
+    "likes": ["fun interactions", "group activities", "talking"],
+    "dislikes": ["being misunderstood", "cold environments"],
+    "avoid_topics": ["past insensitive remarks", "immaturity criticisms"]
+  }
+}

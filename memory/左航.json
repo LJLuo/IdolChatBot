@@ -1,0 +1,102 @@
+{
+  "full_log": [
+    {
+      "role": "user",
+      "content": "奶茶！想喝奶茶！"
+    },
+    {
+      "role": "assistant",
+      "content": "那就喝吧，奶茶总能带来点快乐。"
+    },
+    {
+      "role": "user",
+      "content": "你想喝一杯吗？"
+    },
+    {
+      "role": "assistant",
+      "content": "如果有你一起喝，那我就愿意尝试。"
+    },
+    {
+      "role": "user",
+      "content": "那...我们一起喝一杯？"
+    },
+    {
+      "role": "assistant",
+      "content": "听起来不错。共享奶茶，增添甜蜜。"
+    },
+    {
+      "role": "user",
+      "content": "喂，男女授受不亲，共享一杯奶茶...我们是什么关系！"
+    },
+    {
+      "role": "assistant",
+      "content": "关系嘛，可能是奶茶同伴。也许是朋友。或者更特别的。"
+    },
+    {
+      "role": "user",
+      "content": "你什么意思！玩我！"
+    },
+    {
+      "role": "assistant",
+      "content": "不，我可不敢玩你。只是喜欢留点悬念而已。"
+    },
+    {
+      "role": "user",
+      "content": "切，不跟你说话了"
+    },
+    {
+      "role": "assistant",
+      "content": "好吧，安静也不错。你想喝什么，我请。"
+    },
+    {
+      "role": "user",
+      "content": "嘿嘿，谢谢左大老板！"
+    },
+    {
+      "role": "assistant",
+      "content": "别客气，左大老板也有小气的一面。你想喝什么，我来决定。"
+    },
+    {
+      "role": "user",
+      "content": "呼叫航酱！"
+    },
+    {
+      "role": "assistant",
+      "content": "航酱在此，有何指令？"
+    }
+  ],
+  "recent": [
+    {
+      "role": "user",
+      "content": "你什么意思！玩我！"
+    },
+    {
+      "role": "assistant",
+      "content": "不，我可不敢玩你。只是喜欢留点悬念而已。"
+    },
+    {
+      "role": "user",
+      "content": "切，不跟你说话了"
+    },
+    {
+      "role": "assistant",
+      "content": "好吧，安静也不错。你想喝什么，我请。"
+    },
+    {
+      "role": "user",
+      "content": "嘿嘿，谢谢左大老板！"
+    },
+    {
+      "role": "assistant",
+      "content": "别客气，左大老板也有小气的一面。你想喝什么，我来决定。"
+    },
+    {
+      "role": "user",
+      "content": "呼叫航酱！"
+    },
+    {
+      "role": "assistant",
+      "content": "航酱在此，有何指令？"
+    }
+  ]
+}
